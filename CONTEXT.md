@@ -9,6 +9,7 @@ Desenvolver o Microsserviço A: API REST de gerenciamento de pessoas, consumida 
 - Branch de trabalho: `develop`, conforme esclarecimento do usuário. Não trabalhar diretamente em `main`.
 - JDK 21 está instalado. Maven 3.10.2 está em `C:\Program Files\Apache\Maven\apache-maven-3.10.2`.
 - Os arquivos não rastreados preexistentes `.idea/`, `AGENTS.md` e `CONTEXT.md` foram preservados; `.idea/` não foi alterado.
+- `.idea/` agora está excluída pelo `.gitignore` da raiz e permanece local, fora do Git.
 
 ## Diretrizes técnicas acordadas
 

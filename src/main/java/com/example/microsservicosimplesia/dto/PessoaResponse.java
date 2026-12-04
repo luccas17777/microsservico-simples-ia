@@ -2,9 +2,9 @@ package com.example.microsservicosimplesia.dto;
 
 import com.example.microsservicosimplesia.entity.Pessoa;
 
-public record PessoaResponse(Long id, String nome, String email, String cidade) {
+public record PessoaResponse(String nome, String email, String telefone) {
 
     public static PessoaResponse from(Pessoa pessoa) {
-        return new PessoaResponse(pessoa.getId(), pessoa.getNome(), pessoa.getEmail(), pessoa.getCidade());
+        return new PessoaResponse(pessoa.getNome(), pessoa.getEmail(), pessoa.getTelefone());
     }
 }

@@ -14,7 +14,7 @@ public record PessoaRequest(
         @Size(max = 254, message = "O email deve ter no máximo 254 caracteres.")
         String email,
 
-        @NotBlank(message = "A cidade é obrigatória.")
-        @Size(max = 100, message = "A cidade deve ter no máximo 100 caracteres.")
-        String cidade) {
+        @NotBlank(message = "Telefone é obrigatório.")
+        @Size(min = 11, max = 11, message = "Telefone com DD")
+        String telefone) {
 }

@@ -24,5 +24,5 @@ public class Pessoa {
 
     private String email;
 
-    private String cidade;
+    private String telefone;
 }

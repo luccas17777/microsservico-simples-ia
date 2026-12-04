@@ -37,6 +37,11 @@ public class PessoaController {
         return pessoaService.buscarPorId(id);
     }
 
+    @GetMapping("email/{email}")
+    public PessoaResponse buscarPorEmail(@PathVariable String email){
+        return pessoaService.buscarPorEmail(email);
+    }
+
     @PostMapping
     @ResponseStatus(HttpStatus.CREATED)
     public PessoaResponse criar(@Valid @RequestBody PessoaRequest request) {

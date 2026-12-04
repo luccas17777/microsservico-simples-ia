@@ -29,6 +29,10 @@ public class PessoaService {
         return PessoaResponse.from(buscarEntidade(id));
     }
 
+    public PessoaResponse buscarPorEmail(String email){
+        return PessoaResponse.from(pessoaRepository.findByEmail(email));
+    }
+
     public PessoaResponse criar(PessoaRequest request) {
         Pessoa pessoa = new Pessoa();
         aplicarDados(pessoa, request);
@@ -52,6 +56,6 @@ public class PessoaService {
     private void aplicarDados(Pessoa pessoa, PessoaRequest request) {
         pessoa.setNome(request.nome().trim());
         pessoa.setEmail(request.email().trim());
-        pessoa.setCidade(request.cidade().trim());
+        pessoa.setTelefone(request.telefone().trim());
     }
 }
